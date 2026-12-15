@@ -1,0 +1,17 @@
+
+3. Printing statistics.
+
+=== mod_switch ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      112 wires
+      297 wire bits
+        4 public wires
+      189 public wire bits
+        4 ports
+      189 port bits
+       27 cells
+       18   CARRY4
+        9   LUT2
+

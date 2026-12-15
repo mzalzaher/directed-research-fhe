@@ -1,0 +1,2 @@
+ep_lanes,dsp,multipliers,luts,registers,dsps,bram,wns_ns,fmax_mhz,cycles,us_per_bootstrap
+1,on,41,8804,3157,41,0,0.568,106.0,1133,10.69

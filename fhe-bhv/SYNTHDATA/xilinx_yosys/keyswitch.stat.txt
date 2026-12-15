@@ -1,0 +1,23 @@
+
+3. Printing statistics.
+
+=== keyswitch ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    89595 wires
+   102257 wire bits
+       54 public wires
+    10352 public wire bits
+        5 ports
+     9632 port bits
+     2546 cells
+      116   CARRY4
+      576   DSP48E1
+      128   INV
+      136   LUT2
+     1072   LUT3
+       42   LUT4
+      463   LUT5
+       13   LUT6
+

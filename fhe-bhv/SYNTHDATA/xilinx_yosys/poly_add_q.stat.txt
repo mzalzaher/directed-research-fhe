@@ -1,0 +1,17 @@
+
+3. Printing statistics.
+
+=== poly_add_q ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      515 wires
+     1280 wire bits
+        3 public wires
+      768 public wire bits
+        3 ports
+      768 port bits
+      320 cells
+       64   CARRY4
+      256   LUT2
+

@@ -1,0 +1,17 @@
+
+3. Printing statistics.
+
+=== sample_extract ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      499 wires
+     1279 wire bits
+        4 public wires
+      784 public wire bits
+        4 ports
+      784 port bits
+      300 cells
+       60   CARRY4
+      240   INV
+

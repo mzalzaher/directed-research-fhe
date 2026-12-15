@@ -1,0 +1,31 @@
+##### L=1 12:33:33
+1 warning, 0 errors
+=== nexys_a7_top, ECP5 LFE5U-85F (Yosys + nextpnr, DSPs allowed)
+LUT4                 13802 / 83640
+Registers             3141 / 83640   (with the wrapper's port registers)
+MULT18X18D              41 / 156
+BRAM (DP16KD)            0 / 208
+Fmax               57.24 MHz (after routing)
+log in build/pnr_ecp5/nexys_a7_top_L1/nextpnr.log, report in build/pnr_ecp5/nexys_a7_top_L1/report.json
+##### L=2 12:39:35
+1 warning, 0 errors
+=== nexys_a7_top, ECP5 LFE5U-85F (Yosys + nextpnr, DSPs allowed)
+LUT4                 14821 / 83640
+Registers             3141 / 83640   (with the wrapper's port registers)
+MULT18X18D              73 / 156
+BRAM (DP16KD)            0 / 208
+Fmax               53.82 MHz (after routing)
+log in build/pnr_ecp5/nexys_a7_top_L2/nextpnr.log, report in build/pnr_ecp5/nexys_a7_top_L2/report.json
+##### L=4 12:49:37
+1 warning, 0 errors
+=== nexys_a7_top, ECP5 LFE5U-85F (Yosys + nextpnr, DSPs allowed)
+LUT4                 16941 / 83640
+Registers             3140 / 83640   (with the wrapper's port registers)
+MULT18X18D             137 / 156
+BRAM (DP16KD)            0 / 208
+Fmax               44.35 MHz (after routing)
+log in build/pnr_ecp5/nexys_a7_top_L4/nextpnr.log, report in build/pnr_ecp5/nexys_a7_top_L4/report.json
+##### L=8 13:14:26
+ERROR: Unable to place cell 'dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_45_DI_LUT4_Z_D_CCU2C_S1_A1_LUT4_Z_D_LUT4_Z_D_LUT4_Z_D_LUT4_Z_1_D_LUT4_Z_D_LUT4_Z_D_MULT18X18D_P15_2', no BELs remaining to implement cell type 'MULT18X18D'
+0 warnings, 1 error
+done 13:15:31

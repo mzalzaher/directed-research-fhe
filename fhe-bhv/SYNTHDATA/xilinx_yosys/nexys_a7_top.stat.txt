@@ -1,0 +1,28 @@
+
+3. Printing statistics.
+
+=== nexys_a7_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    14387 wires
+    30465 wire bits
+       53 public wires
+     4656 public wire bits
+        5 ports
+       15 port bits
+    13105 cells
+        1   BUFG
+      784   CARRY4
+       41   DSP48E1
+     3118   FDRE
+        9   FDSE
+      287   INV
+     3146   LUT2
+     1907   LUT3
+      894   LUT4
+     2205   LUT5
+      671   LUT6
+       41   MUXF7
+        1   MUXF8
+

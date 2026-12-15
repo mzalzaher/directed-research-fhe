@@ -1,0 +1,23 @@
+
+3. Printing statistics.
+
+=== external_product ===
+
+        +----------Local Count, excluding submodules.
+        | 
+   633605 wires
+   714428 wire bits
+       86 public wires
+    10368 public wire bits
+        5 ports
+     5120 port bits
+    48206 cells
+     1120   CARRY4
+     4096   DSP48E1
+       11   INV
+     1342   LUT2
+    22822   LUT3
+     2814   LUT4
+    14893   LUT5
+     1108   LUT6
+

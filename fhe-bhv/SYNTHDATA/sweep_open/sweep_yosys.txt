@@ -1,0 +1,33 @@
+##### L=1 12:30:54
+=== nexys_a7_top, EP_LANES = 1, Xilinx 7-series (Yosys synth_xilinx)
+LUTs       8720
+Registers  3127
+DSP48E1    41
+CARRY4     784
+BRAM       0
+full cell list in build/synth_yosys/nexys_a7_top_L1/stat.txt, log in build/synth_yosys/nexys_a7_top_L1/yosys.log
+##### L=2 12:31:34
+=== nexys_a7_top, EP_LANES = 2, Xilinx 7-series (Yosys synth_xilinx)
+LUTs       8771
+Registers  3127
+DSP48E1    73
+CARRY4     800
+BRAM       0
+full cell list in build/synth_yosys/nexys_a7_top_L2/stat.txt, log in build/synth_yosys/nexys_a7_top_L2/yosys.log
+##### L=4 12:32:10
+=== nexys_a7_top, EP_LANES = 4, Xilinx 7-series (Yosys synth_xilinx)
+LUTs       8606
+Registers  3126
+DSP48E1    137
+CARRY4     831
+BRAM       0
+full cell list in build/synth_yosys/nexys_a7_top_L4/stat.txt, log in build/synth_yosys/nexys_a7_top_L4/yosys.log
+##### L=8 12:32:46
+=== nexys_a7_top, EP_LANES = 8, Xilinx 7-series (Yosys synth_xilinx)
+LUTs       8709
+Registers  3125
+DSP48E1    265
+CARRY4     895
+BRAM       0
+full cell list in build/synth_yosys/nexys_a7_top_L8/stat.txt, log in build/synth_yosys/nexys_a7_top_L8/yosys.log
+done 12:33:24

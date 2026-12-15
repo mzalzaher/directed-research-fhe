@@ -1,0 +1,10 @@
+=== nexys_a7_top on xc7a100tcsg324-1, after routing
+EP_LANES   4 (137 multipliers), DSPs allowed (use_dsp)
+LUTs       10304 / 63400
+Registers  3388 / 126800
+DSPs       127 / 240
+BRAM tiles 0 / 135
+WNS        -6.118 ns at 10.0 ns (TIMING FAILED: do not run at 100 MHz)
+Fmax       62.0 MHz (after routing)
+Bootstrap  356 cycles = 3.56 us at 100 MHz, 5.74 us at Fmax
+bitstream  build/sweep/L4_dspon/nexys_a7_top.bit

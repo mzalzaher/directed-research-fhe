@@ -1,0 +1,59 @@
+flow,module,variant,luts,inv,registers,dsp,carry,fmax_mhz,note
+xilinx_yosys,mod_switch,,9,0,0,0,18,,area only
+xilinx_yosys,decompose,,5,0,0,0,5,,area only
+xilinx_yosys,decompose_poly,,80,0,0,0,80,,area only
+xilinx_yosys,monomial_mul,,1117,20,0,0,70,,area only
+xilinx_yosys,poly_add_q,,256,0,0,0,64,,area only
+xilinx_yosys,poly_sub_q,,272,0,0,0,64,,area only
+xilinx_yosys,sample_extract,,0,240,0,0,60,,area only
+xilinx_yosys,poly_mul_digit,,2678,0,0,256,60,,area only
+xilinx_yosys,keyswitch,,1726,128,0,576,116,,area only
+xilinx_yosys,external_product,,42979,11,0,4096,1120,,area only
+xilinx_yosys,cmux,,45886,52,0,4096,1382,,area only
+xilinx_yosys,blind_rotate,,63704,230,519,4096,1461,,area only
+xilinx_yosys,bootstrap,,65430,598,710,4672,1655,,area only
+ecp5_nextpnr,mod_switch,,90,,99,0,,374.5,registers include wrapper
+ecp5_nextpnr,decompose,,26,,32,0,,143.9,registers include wrapper
+ecp5_nextpnr,decompose_poly,,416,,512,0,,128.0,registers include wrapper
+ecp5_nextpnr,monomial_mul,,2257,,517,0,,101.6,registers include wrapper
+ecp5_nextpnr,poly_add_q,,320,,768,0,,320.9,registers include wrapper
+ecp5_nextpnr,poly_sub_q,,320,,768,0,,322.8,registers include wrapper
+ecp5_nextpnr,sample_extract,,300,,544,0,,322.5,registers include wrapper
+ecp5_nextpnr,poly_mul_digit,dsp,,,,256,,,does not fit: 256 of 156 MULT18X18D
+ecp5_nextpnr,poly_mul_digit,nodsp,53781,,576,0,,27.8,placement estimate; routing stopped (congested)
+ecp5_nextpnr,keyswitch,nodsp,135172,,,0,,,does not fit: 161% of LUT4s
+xilinx_vivado,poly_mul_digit,xc7a200tfbg484-2,1680,,0,312,,,synthesis only; no Fmax (old script)
+xilinx_vivado,bootstrap,xc7a200tfbg484-2,431559,,758,740,,23.4,synthesis only; Fmax before routing; DSPs capped at 740; 321% of LUTs
+xilinx_yosys,nexys_a7_top,EP_LANES=1,8823,287,3127,41,784,,area only; whole board design incl. key ROMs and test vectors; 1124 cycles per bootstrap
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=1,10501,,3155,0,,76.5,after routing; WNS -3.066 ns at 10 ns (timing failed at 100 MHz); multipliers all in LUTs; 1124 cycles = 14.7 us at Fmax
+xilinx_yosys,nexys_a7_top,EP_LANES=1 pathfix,8720,287,3127,41,784,,area only; digits in shift registers + use_dsp; 1124 cycles
+xilinx_yosys,nexys_a7_top,EP_LANES=2 pathfix,8771,319,3127,73,800,,area only; 612 cycles
+xilinx_yosys,nexys_a7_top,EP_LANES=4 pathfix,8606,386,3126,137,831,,area only; 356 cycles
+xilinx_yosys,nexys_a7_top,EP_LANES=8 pathfix,8709,522,3125,265,895,,area only; 228 cycles; 265 DSPs > 240 on xc7a100t
+ecp5_nextpnr,nexys_a7_top,EP_LANES=1 pathfix,13802,,3141,41,,57.24,after routing; 1124 cycles = 19.6 us; critical path: ksk ROM read -> multiply -> a_acc
+ecp5_nextpnr,nexys_a7_top,EP_LANES=2 pathfix,14821,,3141,73,,53.82,after routing; 612 cycles = 11.4 us; critical path: ksk ROM read -> multiply -> a_acc
+ecp5_nextpnr,nexys_a7_top,EP_LANES=4 pathfix,16941,,3140,137,,44.35,after routing; 356 cycles = 8.0 us; critical path: digit -> 4 multipliers -> 4-term sum -> acc
+ecp5_nextpnr,nexys_a7_top,EP_LANES=8 pathfix,,,,265,,,does not fit: 265 multipliers > 156 MULT18X18D
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=1 dspon pathfix,9183,,3491,41,,81.4,after routing; 41 multipliers; WNS -2.291 ns at 10 ns; 1124 cycles = 13.82 us at Fmax
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=1 dspoff pathfix,10507,,3167,0,,96.6,after routing; 41 multipliers; WNS -0.353 ns at 10 ns; 1124 cycles = 11.64 us at Fmax
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=2 dspon pathfix,9394,,3456,73,,81.5,after routing; 73 multipliers; WNS -2.273 ns at 10 ns; 612 cycles = 7.51 us at Fmax
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=2 dspoff pathfix,12717,,3186,0,,97.1,after routing; 73 multipliers; WNS -0.295 ns at 10 ns; 612 cycles = 6.30 us at Fmax
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=4 dspon pathfix,10304,,3388,127,,62.0,after routing; 137 multipliers; WNS -6.118 ns at 10 ns; 356 cycles = 5.74 us at Fmax
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=4 dspoff pathfix,17114,,3240,0,,80.4,after routing; 137 multipliers; WNS -2.436 ns at 10 ns; 356 cycles = 4.43 us at Fmax
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=8 dspon pathfix,16442,,3673,199,,46.2,after routing; 265 multipliers; WNS -11.652 ns at 10 ns; 228 cycles = 4.94 us at Fmax
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=8 dspoff pathfix,25795,,3386,0,,58.7,after routing; 265 multipliers; WNS -7.049 ns at 10 ns; 228 cycles = 3.89 us at Fmax
+xilinx_yosys,nexys_a7_top,EP_LANES=1 pipelined,9337,,3138,41,720,,area only; key ROM rows registered + EP products registered + lane adder tree; 1132 cycles
+xilinx_yosys,nexys_a7_top,EP_LANES=2 pipelined,9945,,3138,73,856,,area only; 620 cycles
+xilinx_yosys,nexys_a7_top,EP_LANES=4 pipelined,10412,,3137,137,871,,area only; 364 cycles
+xilinx_yosys,nexys_a7_top,EP_LANES=8 pipelined,11978,,3136,265,903,,area only; 236 cycles; 265 DSPs > 240 on xc7a100t
+ecp5_nextpnr,nexys_a7_top,EP_LANES=1 pipelined,13802,,3808,41,,71.06,after routing; 1132 cycles = 15.9 us; critical path: ACC -> rotate -> subtract -> diff (cmux)
+ecp5_nextpnr,nexys_a7_top,EP_LANES=2 pipelined,14838,,4320,73,,70.30,after routing; 620 cycles = 8.8 us; critical path: e -> rotate -> subtract -> diff (cmux)
+ecp5_nextpnr,nexys_a7_top,EP_LANES=4 pipelined,16806,,5343,137,,62.10,after routing; 364 cycles = 5.9 us; critical path: ks digit -> multiply -> a_acc
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=1 dspon pipelined+ks,8804,,3157,41,,106.0,after routing; WNS +0.568 ns at 10 ns (timing met); 1133 cycles = 10.69 us at Fmax / 11.33 us at 100 MHz
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=1 dspoff pipelined+ks,10749,,4018,0,,107.7,after routing; WNS +0.713 ns (timing met); 1133 cycles = 10.52 us at Fmax
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=2 dspon pipelined+ks,9322,,3146,73,,101.3,after routing; WNS +0.133 ns (timing met); 621 cycles = 6.13 us at Fmax / 6.21 us at 100 MHz
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=2 dspoff pipelined+ks,12919,,4542,0,,104.5,after routing; WNS +0.433 ns (timing met); 621 cycles = 5.94 us at Fmax
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=4 dspon pipelined+ks,9505,,3173,139,,101.5,after routing; WNS +0.146 ns (timing met); 365 cycles = 3.60 us at Fmax / 3.65 us at 100 MHz
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=4 dspoff pipelined+ks,17278,,5616,0,,101.6,after routing; WNS +0.159 ns (timing met); 365 cycles = 3.59 us at Fmax
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=8 dspon pipelined+ks,11679,,3779,240,,64.9,after routing; WNS -5.403 ns (failed); all 240 DSPs; 237 cycles = 3.65 us at Fmax; critical path: lane adder tree packed into a chain of 6 DSP48s
+xilinx_vivado_impl,nexys_a7_top,xc7a100tcsg324-1 EP_LANES=8 dspoff pipelined+ks,26095,,7738,0,,75.7,after routing; WNS -3.214 ns (failed); 237 cycles = 3.13 us at Fmax; critical path: product registers -> 8-lane adder tree -> acc (20 levels)

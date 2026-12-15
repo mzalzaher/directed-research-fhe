@@ -1,0 +1,18 @@
+
+3. Printing statistics.
+
+=== decompose_poly ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      563 wires
+     1680 wire bits
+       35 public wires
+     1088 public wire bits
+        2 ports
+      512 port bits
+      160 cells
+       80   CARRY4
+       48   LUT2
+       32   LUT3
+

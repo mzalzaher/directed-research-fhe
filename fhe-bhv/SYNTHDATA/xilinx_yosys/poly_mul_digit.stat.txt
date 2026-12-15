@@ -1,0 +1,22 @@
+
+3. Printing statistics.
+
+=== poly_mul_digit ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    39343 wires
+    44690 wire bits
+        4 public wires
+      832 public wire bits
+        3 ports
+      576 port bits
+     2994 cells
+       60   CARRY4
+      256   DSP48E1
+       74   LUT2
+     1428   LUT3
+      177   LUT4
+      929   LUT5
+       70   LUT6
+

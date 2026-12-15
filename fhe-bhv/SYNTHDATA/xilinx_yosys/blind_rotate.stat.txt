@@ -1,0 +1,25 @@
+
+3. Printing statistics.
+
+=== blind_rotate ===
+
+        +----------Local Count, excluding submodules.
+        | 
+   644325 wires
+   779080 wire bits
+       15 public wires
+    34360 public wire bits
+       10 ports
+    33585 port bits
+    70011 cells
+        1   BUFG
+     1461   CARRY4
+     4096   DSP48E1
+      519   FDRE
+      230   INV
+     2162   LUT2
+    25269   LUT3
+    11146   LUT4
+    19852   LUT5
+     5275   LUT6
+

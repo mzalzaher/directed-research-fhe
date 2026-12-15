@@ -1,0 +1,23 @@
+
+3. Printing statistics.
+
+=== cmux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+   637499 wires
+   721588 wire bits
+       10 public wires
+     9738 public wire bits
+        6 ports
+     5125 port bits
+    51416 cells
+     1382   CARRY4
+     4096   DSP48E1
+       52   INV
+     1881   LUT2
+    24366   LUT3
+     3099   LUT4
+    15498   LUT5
+     1042   LUT6
+

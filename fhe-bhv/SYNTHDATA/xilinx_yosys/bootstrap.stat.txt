@@ -1,0 +1,25 @@
+
+3. Printing statistics.
+
+=== bootstrap ===
+
+        +----------Local Count, excluding submodules.
+        | 
+   734769 wires
+   923109 wire bits
+       29 public wires
+    85629 public wire bits
+       11 ports
+    42532 port bits
+    73066 cells
+        1   BUFG
+     1655   CARRY4
+     4672   DSP48E1
+      710   FDRE
+      598   INV
+     2316   LUT2
+    26337   LUT3
+    11162   LUT4
+    20310   LUT5
+     5305   LUT6
+

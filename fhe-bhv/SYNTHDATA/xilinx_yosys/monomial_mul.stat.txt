@@ -1,0 +1,21 @@
+
+3. Printing statistics.
+
+=== monomial_mul ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      957 wires
+     3168 wire bits
+        5 public wires
+      522 public wire bits
+        3 ports
+      517 port bits
+     1207 cells
+       70   CARRY4
+       20   INV
+      661   LUT3
+      135   LUT4
+      303   LUT5
+       18   LUT6
+

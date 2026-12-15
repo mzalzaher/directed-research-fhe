@@ -1,0 +1,63 @@
+Info: Critical path report for clock 'clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.52  0.52 Source dut.bs.br.cm.ep.dig[0]_TRELLIS_FF_Q_14.Q
+Info:    routing  6.91  7.43 Net dut.bs.br.cm.ep.dig[0][13] (31,48) -> (114,10)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_136_DI_LUT4_Z_D_LUT4_Z_D_MULT18X18D_P0_P15_MULT18X18D_P14.B1
+Info:      logic  3.93  11.36 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_136_DI_LUT4_Z_D_LUT4_Z_D_MULT18X18D_P0_P15_MULT18X18D_P14.P1
+Info:    routing  5.36  16.72 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_136_DI_LUT4_Z_D_LUT4_Z_D_MULT18X18D_P0_P15_MULT18X18D_P14_P1[3] (114,10) -> (58,31)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_136_DI_LUT4_Z_D_LUT4_Z_D_MULT18X18D_P0_P15_MULT18X18D_P14_P2_LUT4_Z.D
+Info:                          Defined in:
+Info:                               D:\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  16.96 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_136_DI_LUT4_Z_D_LUT4_Z_D_MULT18X18D_P0_P15_MULT18X18D_P14_P2_LUT4_Z.F
+Info:    routing  0.93  17.89 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_136_DI_LUT4_Z_D_LUT4_Z_D_MULT18X18D_P0_P15_MULT18X18D_P14_P2[4] (58,31) -> (57,32)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_136_DI_LUT4_Z_D_LUT4_Z_D_MULT18X18D_P0_P2_LUT4_Z.D
+Info:                          Defined in:
+Info:                               D:\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  18.12 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_136_DI_LUT4_Z_D_LUT4_Z_D_MULT18X18D_P0_P2_LUT4_Z.F
+Info:    routing  0.63  18.75 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_136_DI_LUT4_Z_D_LUT4_Z_D_MULT18X18D_P0_P2[2] (57,32) -> (57,32)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_139_DI_LUT4_Z_D_CCU2C_S1_A0_LUT4_Z.C
+Info:                          Defined in:
+Info:                               D:\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  18.99 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_139_DI_LUT4_Z_D_CCU2C_S1_A0_LUT4_Z.F
+Info:    routing  1.18  20.18 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_139_DI_LUT4_Z_D_CCU2C_S1_A0 (57,32) -> (56,35)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_139_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB0.A
+Info:      logic  0.45  20.62 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_139_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  20.62 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_139_DI_LUT4_Z_D_CCU2C_S1$CCU2_FCI_INT (56,35) -> (56,35)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_139_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  20.62 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_139_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  20.62 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_139_DI_LUT4_Z_D_CCU2C_S1_COUT (56,35) -> (56,35)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_141_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               D:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               D:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.69 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_141_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  20.69 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_141_DI_LUT4_Z_D_CCU2C_S1$CCU2_FCI_INT (56,35) -> (56,35)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_141_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  20.69 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_141_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  20.69 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_141_DI_LUT4_Z_D_CCU2C_S1_COUT (56,35) -> (57,35)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_143_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               D:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               D:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.76 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_143_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  20.76 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_143_DI_LUT4_Z_D_CCU2C_S1$CCU2_FCI_INT (57,35) -> (57,35)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_143_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  20.76 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_143_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  20.76 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_143_DI_LUT4_Z_D_CCU2C_S1_COUT (57,35) -> (57,35)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               D:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               D:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:      logic  0.07  20.84 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  20.84 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145_DI_LUT4_Z_D_CCU2C_S1$CCU2_FCI_INT (57,35) -> (57,35)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.40  21.24 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145_DI_LUT4_Z_D_CCU2C_S1$CCU2_COMB1.F
+Info:    routing  0.94  22.18 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145_DI_LUT4_Z_D[1] (57,35) -> (59,36)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145_DI_LUT4_Z.D
+Info:                          Defined in:
+Info:                               D:\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  22.42 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145_DI_LUT4_Z.F
+Info:    routing  0.13  22.55 Net dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145_DI (59,36) -> (59,36)
+Info:                          Sink dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145.DI
+Info:      setup  0.00  22.55 Source dut.bs.br.cm.add_A.y_TRELLIS_FF_Q_145.DI
+Info: 6.46 ns logic, 16.09 ns routing
